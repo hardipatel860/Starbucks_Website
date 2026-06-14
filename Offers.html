@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Offers For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+    <img src="https://www.starbucks.in/assets/icon/logo.png" alt="Starbucks Logo" class="zoom-hover">
+    <nav>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/home.html" class="zoom-hover">Home</a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/gift.html" class="zoom-hover">Gift</a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/order.html" class="zoom-hover">Order</a>
+      <a>
+      <ul>
+        <li id="payBtn" class="zoom-hover">Pay</li>
+      </ul>
+      </a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/Offers.html" class="active zoom-hover">Offers</a>
+    </nav>
+    
+    <div class="search-profile">
+  <div class="search-box">
+    🔍<input type="text" placeholder="Looking for something specific?">
+  </div>
+  <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/%F0%9F%91%A4(profile%20icon).html" class="zoom-hover profile-icon" title="Go to Profile">👤</a>
+</div>
+    </header>
+
+  <h1>Offers For You</h1>
+
+  <div class="search-bar">
+    <div class="search-box">
+    <input type="text" class="search-input" placeholder="Enter Coupon Code">
+    <button class="search-button">
+      <img src="https://img.icons8.com/ios-glyphs/30/search--v1.png" alt="Search">
+    </button>
+    </div>
+  </div>
+
+  <div class="offers">
+    <div class="offer-card">
+      <span class="tag-yellow">Classic Hot Coffee</span>
+      <span class="tag-red">TODAY'S SPECIAL</span>
+      <div class="offer-title">Free Chocolate of your choice on minimum order value of ₹499/-</div>
+      <div class="offer-desc">
+        Classic Hot Coffee((180 ml) - 105 kcal) .105 kcal
+      </div>
+      <a class="offer-link" href="#">Show More</a>
+      <a class="offer-link" href="#">Min Cart Value excluding delivery fees and taxes ₹ 899</a>
+      <a class="offer-link" href="#">Please login to avail offers</a>
+    </div>
+
+    <div class="offer-card">
+      <span class="tag-yellow">Chilli Cheese Toast</span>
+      <span class="tag-red">PAYTMKOREAN</span>
+      <div class="offer-title">Assured cashback up to ₹100 on Paytm UPI Lite/ UPI</div>
+      <div class="offer-desc">
+        Per Serve (140 g)  - 471 kcal
+      </div><br>
+      <a class="offer-link" href="#">Show More</a>
+      <a class="offer-link" href="#">Min Cart Value excluding delivery fees and taxes ₹ 399</a>
+      <a class="offer-link" href="#">Please login to avail offers</a>
+    </div>
+
+    <div class="offer-card">
+      <span class="tag-yellow">Picco Cappuccino</span>
+      <span class="tag-red">FREE SIDE</span>
+      <div class="offer-title">Free Side of your choice</div><br>
+      <div class="offer-desc">
+        Per Serve (140 g)  - 471 kcal
+      </div><br>
+      <a class="offer-link" href="#">Show More</a>
+      <a class="offer-link" href="#">Min Cart Value excluding delivery fees and taxes ₹ 799</a>
+      <a class="offer-link" href="#">Please login to avail offers</a>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Login</h2>
+      <label>USERNAME</label>
+      <input type="text" placeholder="Enter Email ID or Mobile Number *">
+      <label>PASSWORD</label>
+      <input type="password" placeholder="Enter Password *">
+      <p class="signup">Don't have an account? <a href="#">SignUp</a></p>
+      <button class="login-btn">Login</button>
+      <p class="help">Facing trouble logging in? <a href="#">Get Help</a></p>
+      <p class="whatsapp"><img src="https://img.icons8.com/ios-filled/24/25D366/whatsapp.png"/> Already registered via WhatsApp? <a href="#">Continue Here</a></p>
+    </div>
+  </div>
+
+  <script>
+  const modal = document.getElementById("loginModal");
+const btn = document.getElementById("payBtn");
+const span = document.querySelector(".close");
+
+btn.onclick = function () {
+  modal.style.display = "block";
+};
+
+span.onclick = function () {
+  modal.style.display = "none";
+};
+
+window.onclick = function (event) {
+  if (event.target === modal) {
+    modal.style.display = "none";
+  }
+};
+</script>
+
+</body>
+</html>

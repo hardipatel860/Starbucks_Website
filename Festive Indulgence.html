@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Starbucks Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <img src="https://www.starbucks.in/assets/icon/logo.png" alt="Starbucks Logo" class="zoom-hover">
+    <nav>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/home.html" class="zoom-hover">Home</a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/gift.html" class="zoom-hover">Gift</a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/order.html" class="active zoom-hover">Order</a>
+      <a>
+      <ul>
+        <li id="payBtn" class="zoom-hover">Pay</li>
+      </ul>
+      </a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/Offers.html" class="zoom-hover">Offers</a>
+    </nav>
+    <div class="search-profile">
+  <div class="search-box">
+    🔍<input type="text" placeholder="Looking for something specific?">
+  </div>
+  <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/%F0%9F%91%A4(profile%20icon).html" class="zoom-hover profile-icon" title="Go to Profile">👤</a>
+</div>
+    </header>
+
+  <!-- Category Navigation -->
+  <nav class="category-nav">
+    <ul>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/Bestseller.html" class="zoom-hover">Bestseller</a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/Drinks.html" class="zoom-hover">Drinks</a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/Food.html" class="zoom-hover">Food</a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/Coffee%20at%20Home.html" class="zoom-hover">Coffee At Home</a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/Ready%20to%20Eat.html" class="active zoom-hover">Ready to Eat</a>
+    </ul>
+  </nav><br>
+
+  <nav class="category-nav">
+    <ul>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/Festive%20Indulgence.html" class="active zoom-hover">Festive Indulgence</a>
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/NEW%20WEBSITE/Quick%20Bites.html" class="zoom-hover">Quick Bites</a>
+    </ul>
+  </nav>
+
+  <!-- Product Section -->
+  <section class="menu">
+    <h2>Festive Indulgence</h2><br>
+
+    <div class="card-container">
+
+      <div class="card">
+        <img src="e:\OneDrive\Desktop\SNT Soultion\NEW WEBSITE\veg logo.svg" class="veg-icon" alt="veg">
+        <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/115956_1.png" alt="Festive Indulgence Dry Fruit and Nut Fudge - Pack of 8" class="zoom-hover">
+        <h3>Festive Indulgence Dry Fruit and Nut Fudge - Pack of 8</h3>
+        <p class="size">"Serving size: 15g Calories per serving: refer description"</p>
+        <p>Celebrate the festival of lights with this indulgent box of 8 assorted dry fruit and nut fudge. Featuring the delightful flavors of pistachio (65kcal/15g), rose almond (65kcal/15g), cashew (63kcal/15g), and anjeer halwa (56kcal/15g), this luxurious collection is ideal for Diwali gifting or enjoying as a special treat. (Net Weight: 120g)</p>
+        <div class="price-add">
+          <span>₹ 950.00</span>
+          <button class="zoom-hover">Add Item</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="e:\OneDrive\Desktop\SNT Soultion\NEW WEBSITE\veg logo.svg" class="veg-icon" alt="veg">
+        <img src="https://starbucksstatic.cognizantorderserv.com/Items/Small/115958_1.png" alt="Festive Indulgence Dry Fruit and Nut Fudge - Pack of 16" class="zoom-hover">
+        <h3>Festive Indulgence Dry Fruit and Nut Fudge - Pack of 16</h3>
+        <p class="size">"Serving size: 15g Calories per serving: refer description"</p>
+        <p>Celebrate the festival of lights with this indulgent box of 16 assorted dry fruit and nut fudge. Featuring the delightful flavors of pistachio (65kcal/15g), rose almond (65kcal/15g), cashew (63kcal/15g), and anjeer halwa (56kcal/15g), this luxurious collection is ideal for Diwali gifting or enjoying as a special treat. (Net Weight: 240g)</p>
+        <div class="price-add">
+          <span>₹ 1550.00</span>
+          <button class="zoom-hover">Add Item</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Login</h2>
+      <label>USERNAME</label>
+      <input type="text" placeholder="Enter Email ID or Mobile Number *">
+      <label>PASSWORD</label>
+      <input type="password" placeholder="Enter Password *">
+      <p class="signup">Don't have an account? <a href="#">SignUp</a></p>
+      <button class="login-btn">Login</button>
+      <p class="help">Facing trouble logging in? <a href="#">Get Help</a></p>
+      <p class="whatsapp"><img src="https://img.icons8.com/ios-filled/24/25D366/whatsapp.png"/> Already registered via WhatsApp? <a href="#">Continue Here</a></p>
+    </div>
+  </div>
+
+  <script>
+  const modal = document.getElementById("loginModal");
+const btn = document.getElementById("payBtn");
+const span = document.querySelector(".close");
+
+btn.onclick = function () {
+  modal.style.display = "block";
+};
+
+span.onclick = function () {
+  modal.style.display = "none";
+};
+
+window.onclick = function (event) {
+  if (event.target === modal) {
+    modal.style.display = "none";
+  }
+};
+</script>
+
+</body>
+</html>
